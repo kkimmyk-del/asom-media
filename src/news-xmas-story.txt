@@ -1,0 +1,52 @@
+<!-- ▼ お知らせ：クリスマスの小さな物語（2026-12-02）。原稿は asom-media/src/news-xmas-story.txt -->
+<p>いつも ASOM をご覧いただき、ありがとうございます。<br>
+クリスマスに向けて、小さな物語の動画を作りました。</p>
+
+<!-- 動画：再生ボタンを押すと、オルゴールの音色と一緒に流れます -->
+<video src="https://kkimmyk-del.github.io/asom-media/xmas2026_hero_pc6.mp4" poster="https://kkimmyk-del.github.io/asom-media/xmas2026_hero_pc5_first.jpg" controls playsinline preload="none" style="display:block;width:100%;max-width:760px;height:auto;margin:20px auto;border-radius:4px;background:#1B2238"></video>
+
+<p><b>■ クリスマスの小さな物語</b><br>
+雪の夜、ひつじのサンタクロースが、煙突から ASOM の箱を届けます。<br>
+朝、うさぎの女の子が箱を開けると、中にはゴールドのジュエリー。<br>
+再生ボタンを押すと、オルゴールの音色と一緒にご覧いただけます。</p>
+
+<p style="margin:24px 0"><img src="https://kkimmyk-del.github.io/asom-media/xmas2026_story.jpg" alt="暖炉のある部屋で、ASOM の箱を開けるうさぎの女の子。箱の中にバーネックレス、フープピアス、ダイヤモンドリング" width="1100" height="1078" loading="lazy" style="display:block;width:100%;max-width:560px;height:auto;margin:0 auto;border-radius:4px"></p>
+
+<p><b>■ 物語に登場するジュエリー</b></p>
+<!-- 商品の写真と名前。押すと商品ページへ -->
+<div style="display:flex;flex-wrap:wrap;gap:12px;max-width:760px;margin:12px auto 24px">
+  <a href="https://www.asom-store.com/product/1115" style="flex:1 1 150px;display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:13px;line-height:1.7">
+    <img src="https://kkimmyk-del.github.io/asom-media/story/p1115.jpg" alt="Libra リバーシブル バー ネックレス" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
+    <b style="display:block;color:#8A6A2A">Libra</b>リバーシブル バー ネックレス
+  </a>
+  <a href="https://www.asom-store.com/product/1025" style="flex:1 1 150px;display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:13px;line-height:1.7">
+    <img src="https://kkimmyk-del.github.io/asom-media/story/p1025.jpg" alt="Nora ラウンド フープ ピアス" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
+    <b style="display:block;color:#8A6A2A">Nora</b>ラウンド フープ ピアス
+  </a>
+  <a href="https://www.asom-store.com/product/503" style="flex:1 1 150px;display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:13px;line-height:1.7">
+    <img src="https://kkimmyk-del.github.io/asom-media/story/p503.jpg" alt="Orbital Sparkle バゲットダイヤモンド リング" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
+    <b style="display:block;color:#8A6A2A">Orbital Sparkle</b>バゲットダイヤモンド リング
+  </a>
+</div>
+
+<p><b>■ 重ねて楽しむなら</b></p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;max-width:760px;margin:12px auto 24px">
+  <a href="https://www.asom-store.com/product/54" style="flex:1 1 150px;display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:13px;line-height:1.7">
+    <img src="https://kkimmyk-del.github.io/asom-media/story/p54.jpg" alt="Amalfi チェーン 1.1mm幅" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
+    <b style="display:block;color:#8A6A2A">Amalfi</b>チェーン 1.1mm幅
+  </a>
+  <a href="https://www.asom-store.com/product/1040" style="flex:1 1 150px;display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:13px;line-height:1.7">
+    <img src="https://kkimmyk-del.github.io/asom-media/story/p1040.jpg" alt="Letty チェーン イヤーカフ" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
+    <b style="display:block;color:#8A6A2A">Letty</b>チェーン イヤーカフ
+  </a>
+  <a href="https://www.asom-store.com/product/530" style="flex:1 1 150px;display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:13px;line-height:1.7">
+    <img src="https://kkimmyk-del.github.io/asom-media/story/p530.jpg" alt="Gratia ライン ツイスト リング" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
+    <b style="display:block;color:#8A6A2A">Gratia</b>ライン ツイスト リング
+  </a>
+</div>
+
+<p><b>■ クリスマスギフト特集</b><br>
+贈る相手やご予算から選べる、18金のジュエリーを集めました。ギフトラッピングは無料です。<br>
+在庫のある商品は、12月18日 金曜日までのご注文で12月25日までにお届けできます。</p>
+
+<p style="text-align:center;margin:28px 0"><a href="https://www.asom-store.com/page/christmas" style="display:inline-block;min-width:260px;padding:14px 28px;background:#2B2724;color:#fff;text-decoration:none;letter-spacing:.14em;font-size:14px">クリスマスギフト特集を見る</a></p>
