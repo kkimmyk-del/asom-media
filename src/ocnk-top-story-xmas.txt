@@ -80,9 +80,9 @@ html.asom-xmas-on .asom-fe:not(.asom-st){display:none}
         <li>
           <p class="st-cap">リング</p>
           <div class="st-pair">
-          <a href="https://www.asom-store.com/product/503">
-            <img src="https://kkimmyk-del.github.io/asom-media/story/p503.jpg" alt="Orbital Sparkle バゲットダイヤモンド リング" width="52" height="52" loading="lazy">
-            <span class="nm"><i>物語に登場</i><b>Orbital Sparkle</b>バゲットダイヤモンド リング</span>
+          <a href="https://www.asom-store.com/product/507">
+            <img src="https://kkimmyk-del.github.io/asom-media/story/p507.jpg" alt="Orbital Sparkle バゲットカット ダイヤモンド リング" width="52" height="52" loading="lazy">
+            <span class="nm"><i>物語に登場</i><b>Orbital Sparkle</b>バゲットカット ダイヤモンド リング</span>
           </a>
           <span class="st-plus" aria-hidden="true">＋</span>
           <a href="https://www.asom-store.com/product/530">

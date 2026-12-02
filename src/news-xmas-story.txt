@@ -23,9 +23,9 @@
     <img src="https://kkimmyk-del.github.io/asom-media/story/p1025.jpg" alt="Nora ラウンド フープ ピアス" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
     <b style="display:block;color:#8A6A2A">Nora</b>ラウンド フープ ピアス
   </a>
-  <a href="https://www.asom-store.com/product/503" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
-    <img src="https://kkimmyk-del.github.io/asom-media/story/p503.jpg" alt="Orbital Sparkle バゲットダイヤモンド リング" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
-    <b style="display:block;color:#8A6A2A">Orbital Sparkle</b>バゲットダイヤモンド リング
+  <a href="https://www.asom-store.com/product/507" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
+    <img src="https://kkimmyk-del.github.io/asom-media/story/p507.jpg" alt="Orbital Sparkle バゲットカット ダイヤモンド リング" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
+    <b style="display:block;color:#8A6A2A">Orbital Sparkle</b>バゲットカット ダイヤモンド リング
   </a>
 </div>
 
