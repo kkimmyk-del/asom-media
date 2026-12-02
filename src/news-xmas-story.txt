@@ -31,9 +31,9 @@
 
 <p><b>■ 重ねて楽しむなら</b></p>
 <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:760px;margin:12px auto 24px">
-  <a href="https://www.asom-store.com/product/54" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
-    <img src="https://kkimmyk-del.github.io/asom-media/story/p54.jpg" alt="Amalfi チェーン 1.1mm幅" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
-    <b style="display:block;color:#8A6A2A">Amalfi</b>チェーン 1.1mm幅
+  <a href="https://www.asom-store.com/product/785" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
+    <img src="https://kkimmyk-del.github.io/asom-media/story/p54.jpg" alt="Amalfi チェーン 1.1mm幅 45cm" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
+    <b style="display:block;color:#8A6A2A">Amalfi</b>チェーン 1.1mm幅 45cm
   </a>
   <a href="https://www.asom-store.com/product/1040" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
     <img src="https://kkimmyk-del.github.io/asom-media/story/p1040.jpg" alt="Letty チェーン イヤーカフ" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">

@@ -57,9 +57,9 @@ html.asom-xmas-on .asom-fe:not(.asom-st){display:none}
             <span class="nm"><i>物語に登場</i><b>Libra</b>リバーシブル バー ネックレス</span>
           </a>
           <span class="st-plus" aria-hidden="true">＋</span>
-          <a href="https://www.asom-store.com/product/54">
-            <img src="https://kkimmyk-del.github.io/asom-media/story/p54.jpg" alt="Amalfi チェーン 1.1mm幅" width="52" height="52" loading="lazy">
-            <span class="nm"><i>重ねるなら</i><b>Amalfi</b>チェーン 1.1mm幅</span>
+          <a href="https://www.asom-store.com/product/785">
+            <img src="https://kkimmyk-del.github.io/asom-media/story/p54.jpg" alt="Amalfi チェーン 1.1mm幅 45cm" width="52" height="52" loading="lazy">
+            <span class="nm"><i>重ねるなら</i><b>Amalfi</b>チェーン 1.1mm幅 45cm</span>
           </a>
           </div>
         </li>
