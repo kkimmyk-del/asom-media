@@ -66,9 +66,9 @@ html.asom-xmas-on .asom-fe:not(.asom-st){display:none}
         <li>
           <p class="st-cap">耳もと</p>
           <div class="st-pair">
-          <a href="https://www.asom-store.com/product/346">
-            <img src="https://kkimmyk-del.github.io/asom-media/story/p346.jpg" alt="Kepler ラウンド フープ ピアス" width="52" height="52" loading="lazy">
-            <span class="nm"><i>物語に登場</i><b>Kepler</b>ラウンド フープ ピアス</span>
+          <a href="https://www.asom-store.com/product/1025">
+            <img src="https://kkimmyk-del.github.io/asom-media/story/p1025.jpg" alt="Nora ラウンド フープ ピアス" width="52" height="52" loading="lazy">
+            <span class="nm"><i>物語に登場</i><b>Nora</b>ラウンド フープ ピアス</span>
           </a>
           <span class="st-plus" aria-hidden="true">＋</span>
           <a href="https://www.asom-store.com/product/1040">
