@@ -14,32 +14,32 @@
 
 <p><b>■ 物語に登場するジュエリー</b></p>
 <!-- 商品の写真と名前。押すと商品ページへ -->
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin:12px auto 24px">
-  <a href="https://www.asom-store.com/product/1115" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all">
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:760px;margin:12px auto 24px">
+  <a href="https://www.asom-store.com/product/1115" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
     <img src="https://kkimmyk-del.github.io/asom-media/story/p1115.jpg" alt="Libra リバーシブル バー ネックレス" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
     <b style="display:block;color:#8A6A2A">Libra</b>リバーシブル バー ネックレス
   </a>
-  <a href="https://www.asom-store.com/product/1025" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all">
+  <a href="https://www.asom-store.com/product/1025" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
     <img src="https://kkimmyk-del.github.io/asom-media/story/p1025.jpg" alt="Nora ラウンド フープ ピアス" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
     <b style="display:block;color:#8A6A2A">Nora</b>ラウンド フープ ピアス
   </a>
-  <a href="https://www.asom-store.com/product/503" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all">
+  <a href="https://www.asom-store.com/product/503" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
     <img src="https://kkimmyk-del.github.io/asom-media/story/p503.jpg" alt="Orbital Sparkle バゲットダイヤモンド リング" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
     <b style="display:block;color:#8A6A2A">Orbital Sparkle</b>バゲットダイヤモンド リング
   </a>
 </div>
 
 <p><b>■ 重ねて楽しむなら</b></p>
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin:12px auto 24px">
-  <a href="https://www.asom-store.com/product/54" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all">
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:760px;margin:12px auto 24px">
+  <a href="https://www.asom-store.com/product/54" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
     <img src="https://kkimmyk-del.github.io/asom-media/story/p54.jpg" alt="Amalfi チェーン 1.1mm幅" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
     <b style="display:block;color:#8A6A2A">Amalfi</b>チェーン 1.1mm幅
   </a>
-  <a href="https://www.asom-store.com/product/1040" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all">
+  <a href="https://www.asom-store.com/product/1040" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
     <img src="https://kkimmyk-del.github.io/asom-media/story/p1040.jpg" alt="Letty チェーン イヤーカフ" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
     <b style="display:block;color:#8A6A2A">Letty</b>チェーン イヤーカフ
   </a>
-  <a href="https://www.asom-store.com/product/530" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all">
+  <a href="https://www.asom-store.com/product/530" style="display:block;text-align:center;text-decoration:none;color:#4F4841;font-size:12.5px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;min-width:0">
     <img src="https://kkimmyk-del.github.io/asom-media/story/p530.jpg" alt="Gratia ライン ツイスト リング" width="360" height="360" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 8px;border:1px solid #E7DFD2;border-radius:2px">
     <b style="display:block;color:#8A6A2A">Gratia</b>ライン ツイスト リング
   </a>
