@@ -1,0 +1,101 @@
+<!-- ▼ 特集：物語に登場するジュエリー（クリスマスの間だけ） ここから
+     ・貼り付け先：デザイン管理 › 配置/画像/コメント › 自由記入欄6。カボション特集のすぐ上
+     ・12/25 までは、この欄を出してカボション特集を隠す。12/26 0時から自動で逆になる
+       切り替えは、SEO全体設定のヘッダー欄が html に付ける asom-xmas-on（原稿 ocnk-header-herovideo-wait.html）
+     ・土台の見た目は、下のカボション特集の .asom-fe の CSS をそのまま使う。ここは足した分だけ
+     ・商品を替えるとき：下の st-pair の中の商品番号・写真・名前を書き替える
+     ・絵は動画の一場面（GitHub の asom-media）。商品写真は各商品ページの1枚目
+     ・来年：絵・商品・日付を見直す。外すときは「▼ 特集：物語に…」から「▲」までを消す
+     作成：2026-12-02 -->
+<style>
+html:not(.asom-xmas-on) .asom-fe.asom-st{display:none}
+html.asom-xmas-on .asom-fe:not(.asom-st){display:none}
+.asom-fe.asom-st a.fe-ph{display:block}
+.asom-fe.asom-st .fe-ph img{object-position:50% 50%}
+.asom-fe.asom-st .fe{min-height:0}
+.asom-fe.asom-st .fe-tx{padding-top:clamp(26px,3vw,40px);padding-bottom:clamp(26px,3vw,40px)}
+/* 組：物語の一点 ＋ 重ねる一点 */
+.asom-fe.asom-st .st-list{display:grid;gap:14px;margin:18px 0 0;padding:0;list-style:none}
+.asom-fe.asom-st .st-list li{margin:0;padding:0;list-style:none}
+.asom-fe.asom-st .st-cap{display:flex;align-items:center;gap:10px;margin:0 0 6px;font-size:12px;letter-spacing:.14em;color:var(--ink-500)}
+.asom-fe.asom-st .st-cap::after{content:"";flex:1;height:1px;background:var(--line)}
+.asom-fe.asom-st .st-pair{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:8px}
+.asom-fe.asom-st .st-plus{align-self:center;font-family:var(--font-dp);font-size:20px;line-height:1;color:var(--gold)}
+.asom-fe.asom-st .st-pair a{display:flex;align-items:center;gap:10px;min-height:64px;padding:6px 10px 6px 6px;background:#fff;border:1px solid var(--line);border-radius:2px;transition:border-color .3s}
+.asom-fe.asom-st .st-pair a:hover{border-color:var(--gold-soft)}
+.asom-fe.asom-st .st-pair img{position:static;flex:none;width:52px;height:52px;object-fit:cover;border-radius:2px}
+.asom-fe.asom-st .nm{flex:1;min-width:0;font-size:12px;line-height:1.5;color:var(--ink-600);word-break:auto-phrase}
+.asom-fe.asom-st .nm b{display:block;font-family:var(--font-dp);font-style:italic;font-weight:500;font-size:17px;line-height:1.25;letter-spacing:.03em;color:var(--gold-ink)}
+.asom-fe.asom-st .nm i{display:block;font-style:normal;font-size:10.5px;letter-spacing:.1em;color:var(--ink-500)}
+@media screen and (max-width:767px){
+  .asom-fe.asom-st .fe-ph{height:auto;aspect-ratio:1100/1078}
+  .asom-fe.asom-st .st-pair a{flex-direction:column;align-items:flex-start;gap:8px;padding:8px}
+  .asom-fe.asom-st .st-pair img{width:100%;height:auto;aspect-ratio:1/1}
+}
+.asom-fe.asom-st a.fe-btn:hover{background:var(--ink-900);color:#fff !important}
+.asom-fe.asom-st .fe:hover .fe-btn{background:transparent;color:var(--ink-900) !important}
+.asom-fe.asom-st .fe:hover a.fe-btn:hover{background:var(--ink-900);color:#fff !important}
+</style>
+<div class="asom-fe asom-st">
+  <div class="fe">
+    <!-- 左：動画の一場面 -->
+    <a class="fe-ph" href="https://www.asom-store.com/page/christmas">
+      <img src="https://kkimmyk-del.github.io/asom-media/xmas2026_story.jpg" alt="暖炉のある部屋で、ASOM の箱を開けるうさぎの女の子。箱の中にバーネックレス、フープピアス、ダイヤモンドリング" width="1100" height="1078" loading="lazy">
+    </a>
+    <!-- 右：文と、3つの組（物語に登場する一点 ＋ 重ねづけしやすい一点） -->
+    <div class="fe-tx">
+      <p class="fe-label">Christmas Story</p>
+      <p class="fe-en">A Little Story</p>
+      <h3 class="fe-h"><span>物語のジュエリーと、</span><span>重ねて楽しむ一点。</span></h3>
+      <p class="fe-lead">うさぎの女の子が身につけた3つのジュエリーに、重ねづけしやすい一点を合わせました。</p>
+      <ul class="st-list">
+        <li>
+          <p class="st-cap">ネックレス</p>
+          <div class="st-pair">
+          <a href="https://www.asom-store.com/product/1115">
+            <img src="https://www.asom-store.com/data/asom/product/20261030_27dd66.jpg" alt="Libra リバーシブル バー ネックレス" width="52" height="52" loading="lazy">
+            <span class="nm"><i>物語に登場</i><b>Libra</b>リバーシブル バー ネックレス</span>
+          </a>
+          <span class="st-plus" aria-hidden="true">＋</span>
+          <a href="https://www.asom-store.com/product/54">
+            <img src="https://www.asom-store.com/data/asom/product/20261028_b70b6b.jpg" alt="Amalfi チェーン 1.1mm幅" width="52" height="52" loading="lazy">
+            <span class="nm"><i>重ねるなら</i><b>Amalfi</b>チェーン 1.1mm幅</span>
+          </a>
+          </div>
+        </li>
+        <li>
+          <p class="st-cap">耳もと</p>
+          <div class="st-pair">
+          <a href="https://www.asom-store.com/product/346">
+            <img src="https://www.asom-store.com/data/asom/product/20260928_f47a42.jpg" alt="Kepler ラウンド フープ ピアス" width="52" height="52" loading="lazy">
+            <span class="nm"><i>物語に登場</i><b>Kepler</b>ラウンド フープ ピアス</span>
+          </a>
+          <span class="st-plus" aria-hidden="true">＋</span>
+          <a href="https://www.asom-store.com/product/1040">
+            <img src="https://www.asom-store.com/data/asom/product/20261025_bc2495.jpg" alt="Letty チェーン イヤーカフ" width="52" height="52" loading="lazy">
+            <span class="nm"><i>重ねるなら</i><b>Letty</b>チェーン イヤーカフ</span>
+          </a>
+          </div>
+        </li>
+        <li>
+          <p class="st-cap">リング</p>
+          <div class="st-pair">
+          <a href="https://www.asom-store.com/product/503">
+            <img src="https://www.asom-store.com/data/asom/product/20261028_4863a4.jpg" alt="Orbital Sparkle バゲットダイヤモンド リング" width="52" height="52" loading="lazy">
+            <span class="nm"><i>物語に登場</i><b>Orbital Sparkle</b>バゲットダイヤモンド リング</span>
+          </a>
+          <span class="st-plus" aria-hidden="true">＋</span>
+          <a href="https://www.asom-store.com/product/530">
+            <img src="https://www.asom-store.com/data/asom/product/20261028_da17ad.jpg" alt="Gratia ライン ツイスト リング" width="52" height="52" loading="lazy">
+            <span class="nm"><i>重ねるなら</i><b>Gratia</b>ライン ツイスト リング</span>
+          </a>
+          </div>
+        </li>
+      </ul>
+      <a class="fe-btn" href="https://www.asom-store.com/page/christmas">クリスマスギフト特集を見る
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+<!-- ▲ 特集：物語に登場するジュエリー ここまで -->
