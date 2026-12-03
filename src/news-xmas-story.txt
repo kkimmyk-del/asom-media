@@ -3,7 +3,7 @@
 クリスマスに向けて、小さな物語の動画を作りました。</p>
 
 <!-- 動画：上下を切っていない 16:9 の版。再生ボタンを押すと、オルゴールの音色と一緒に流れます -->
-<video src="https://kkimmyk-del.github.io/asom-media/sns/asom_xmas2026_youtube_yoko.mp4" poster="https://kkimmyk-del.github.io/asom-media/sns/asom_xmas2026_yoko_poster.jpg" controls playsinline preload="none" style="display:block;width:100%;max-width:760px;height:auto;margin:20px auto;border-radius:4px;background:#1B2238"></video>
+<video src="https://kkimmyk-del.github.io/asom-media/sns/asom_xmas2026_youtube_yoko_v2.mp4" poster="https://kkimmyk-del.github.io/asom-media/sns/asom_xmas2026_yoko_poster.jpg" controls playsinline preload="none" style="display:block;width:100%;max-width:760px;height:auto;margin:20px auto;border-radius:4px;background:#1B2238"></video>
 
 <p><b>■ クリスマスの小さな物語</b><br>
 雪の夜、ひつじのサンタクロースが、煙突から ASOM の箱を届けます。<br>
